@@ -386,6 +386,24 @@
       .portrait-card{width:100%;max-width:min(400px,100%)}
       .portrait-frame img{max-height:clamp(240px,62vh,520px);max-height:clamp(240px,62svh,520px)}
     }
+
+    /* ===== Featured publication: The Gambia Needs Assessment Report ===== */
+    .pub-feature{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:48px;align-items:center;margin-top:28px;padding:36px;border-radius:var(--radius);background:linear-gradient(135deg,#0a2150,#174185);color:#fff;box-shadow:0 24px 60px rgba(15,44,92,.22);position:relative;overflow:hidden}
+    .pub-feature:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,#ce1126 0 37.5%,#fff 37.5% 43.75%,#0c1c8c 43.75% 56.25%,#fff 56.25% 62.5%,#3a7728 62.5%)}
+    .pub-cover{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4);background:#fff}
+    .pub-cover img{display:block;width:100%;height:auto}
+    .pub-body .label{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--rose)}
+    .pub-body h3{font:600 clamp(1.5rem,2.8vw,2.1rem)/1.2 var(--serif);margin:10px 0 8px;color:#fff}
+    .pub-meta{font-size:13px;color:#c9d5e8;margin:0 0 16px}
+    .pub-body p{font-size:14px;color:#e3ebf7;max-width:62ch}
+    .pub-chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px;padding:0;list-style:none}
+    .pub-chips li{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:12px;color:#fff}
+    .pub-chips b{font-family:var(--serif);font-size:15px;margin-right:4px}
+    .pub-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .pub-actions .btn-light{margin-top:0;border:1px solid #fff;background:transparent;color:#fff}
+    .pub-actions .btn-light:hover{background:#fff;color:var(--navy)}
+    @media(max-width:820px){.pub-feature{grid-template-columns:1fr;gap:28px;padding:28px 22px 28px 28px}.pub-cover{max-width:260px}}
+    @media(max-width:560px){.pub-actions .btn{width:100%}}
   </style>
 </head>
 <body>
@@ -677,6 +695,27 @@
           <article class="insight-card"><span class="label">Long-form writing</span><h3>Essays and publications</h3><p>Organise Substack essays, research outputs, selected publications, and other written contributions in one accessible library.</p></article>
           <article class="insight-card"><span class="label">In the media</span><h3>Features and interviews</h3><p>Collect interviews, media appearances, speaking highlights, and selected public conversations.</p></article>
         </div>
+        <!-- ===== FEATURED PUBLICATION: The Gambia Pilot Project Needs Assessment Report =====
+             The PDF sits in the "documents" folder and the cover picture in "images". Replace either file with the same name to update. -->
+        <article class="pub-feature" id="gambia-report" aria-labelledby="pub-title">
+          <figure class="pub-cover"><img src="images/gambia-needs-assessment-cover.jpg" alt="Cover of The Gambia Pilot Project Needs Assessment Report" width="595" height="770" loading="lazy"></figure>
+          <div class="pub-body">
+            <span class="label">Featured publication · Research report</span>
+            <h3 id="pub-title">The Gambia Pilot Project Needs Assessment Report</h3>
+            <p class="pub-meta">Center of Excellence for Global Food Security and Defense (CEGFSD) · SC State University 1890 Research and Extension · The Gambia, West Africa · October 2021</p>
+            <p>A rapid needs assessment of The Gambia’s agriculture sector and food supply chain, led by Dr. Lamin E. Drammeh as Principal Investigator with Dr. Joshua Idassi, in collaboration with the National Agricultural Research Institute (NARI). Through interviews, focus groups, panel discussions, community bantabas, and farm visits, it documents the barriers facing farmers, especially women, and sets out recommendations on land access, equipment, irrigation, credit, cold storage, and value addition.</p>
+            <ul class="pub-chips" aria-label="Report at a glance">
+              <li><b>22</b> meetings</li>
+              <li><b>2</b> regions</li>
+              <li><b>33</b> survey respondents</li>
+              <li><b>48</b> pages</li>
+            </ul>
+            <div class="pub-actions">
+              <a class="btn btn-gold" href="documents/Gambia-Pilot-Project-Needs-Assessment-Report.pdf" target="_blank" rel="noopener">Read the full report (PDF) <span aria-hidden="true">→</span></a>
+              <a class="btn btn-light" href="documents/Gambia-Pilot-Project-Needs-Assessment-Report.pdf" download>Download PDF</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
