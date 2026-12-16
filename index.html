@@ -416,6 +416,19 @@
     .sa-news-body .btn{margin-top:8px}
     @media(max-width:820px){.sa-news{grid-template-columns:1fr;gap:18px;padding:26px 22px}.sa-news-src{padding:0 0 16px;border-right:0;border-bottom:1px solid rgba(255,255,255,.2)}}
     @media(max-width:560px){.sa-news-body .btn{width:100%}}
+
+    /* ===== Impact update card (Insights section) ===== */
+    .impact-update{display:grid;grid-template-columns:minmax(260px,480px) 1fr;gap:40px;align-items:center;margin-top:24px;padding:28px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);box-shadow:0 14px 40px rgba(15,44,92,.08)}
+    .iu-photo{margin:0}
+    .iu-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 12px 30px rgba(15,44,92,.2)}
+    .iu-photo figcaption{margin-top:10px;font-size:11px;color:var(--muted);line-height:1.5}
+    .iu-body .label{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--green)}
+    .iu-body h3{font:600 clamp(1.3rem,2.4vw,1.75rem)/1.25 var(--serif);margin:8px 0 12px;color:var(--navy)}
+    .iu-body p{font-size:14px;color:var(--muted);max-width:62ch}
+    .iu-chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+    .iu-chips li{padding:8px 14px;border-radius:999px;background:#f1f5fb;border:1px solid #d8e2f1;font-size:12px;color:var(--navy)}
+    .iu-chips b{font:600 15px var(--serif);margin-right:4px;color:var(--gold)}
+    @media(max-width:820px){.impact-update{grid-template-columns:1fr;gap:22px;padding:22px 20px}}
   </style>
 </head>
 <body>
@@ -740,6 +753,25 @@
               <a class="btn btn-gold" href="documents/Gambia-Pilot-Project-Needs-Assessment-Report.pdf" target="_blank" rel="noopener">Read the full report (PDF) <span aria-hidden="true">→</span></a>
               <a class="btn btn-light" href="documents/Gambia-Pilot-Project-Needs-Assessment-Report.pdf" download>Download PDF</a>
             </div>
+          </div>
+        </article>
+
+        <!-- ===== IMPACT UPDATE: solar-powered irrigation and the SC State student exchange (source: U.S. Embassy Banjul) ===== -->
+        <article class="impact-update" id="illiassa-impact" aria-labelledby="iu-title">
+          <figure class="iu-photo">
+            <img src="images/illiassa-solar-irrigation-exchange.jpg" alt="South Carolina State University students and staff with embassy and Gambian hosts during the week-long agriculture exchange in The Gambia" width="592" height="390" loading="lazy">
+            <figcaption>The SC State student delegation with hosts in The Gambia. Photo: U.S. Embassy Banjul, The Gambia.</figcaption>
+          </figure>
+          <div class="iu-body">
+            <span class="label">Impact update · From assessment to action</span>
+            <h3 id="iu-title">Solar-powered irrigation for women gardeners in Illiassa</h3>
+            <p>Water shortages were among the barriers women gardeners described in Illiassa village during the 2021 needs assessment. U.S. Embassy Banjul has since highlighted a U.S. government–funded, solar-powered irrigation system implemented through South Carolina State University that serves the Illiassa Women’s Garden Group and supports more than 400 women in vegetable production.</p>
+            <p>The embassy also welcomed 15 SC State undergraduate students and a staff member to The Gambia for a week-long cultural exchange on agriculture, with meetings at the embassy, the University of The Gambia, and the Ministry of Agriculture. The initiative aims to serve as a model for similar projects nationwide.</p>
+            <ul class="iu-chips" aria-label="Project at a glance">
+              <li><b>49</b> reservoirs serviced</li>
+              <li><b>30,000 L</b> capacity</li>
+              <li><b>400+</b> women supported</li>
+            </ul>
           </div>
         </article>
       </div>
